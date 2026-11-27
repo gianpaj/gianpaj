@@ -5,9 +5,10 @@
 > Tinkerer ✦ Software Developer ✦ Dog father 🐶
 
 - ☀️ I'm living in sunny Madrid, Spain 🌞
-- Tech Stack: `TypeScript | Node.js | PostgreSQL | MongoDB | Next.js | React | Python | Vercel | Generative AI (text and voice) | LiveKit`
+- Tech Stack: `TypeScript | Node.js | PostgreSQL | MongoDB | Next.js | React | Python | FastAPI | Google ADK | Vercel | Generative AI (text and voice) | LiveKit`
 - Blog:
   - <https://gian.cool>
+  - About me: <https://gian.cool/about>
 - Socials:
   <!-- - <img src="https://cdn.jsdelivr.net/gh/gianpaj/gianpaj@1.6/youtube.svg" style="height: 1rem"> [YouTube](https://www.youtube.com/@gianpaj) -->
   - <img src="https://cdn.jsdelivr.net/gh/gianpaj/gianpaj@1.6/twitter-x.svg" style="height: 1rem"> [Twitter/X](https://x.com/gianpaj)
@@ -18,7 +19,7 @@
 
 ## Businesses
 
-- ☎️ [HolaBrisa](https://holabrisa.com) - a thoughtful voice AI receptionist for exceptional hospitality.
+- ☎️ [holaBrisa](https://holabrisa.com) - a 24/7 voice, email and WhatsApp assistant for independent hotels.
 - 🎙️ [SexyVoice.ai](https://sexyvoice.ai) ([repo](https://github.com/gianpaj/sexyvoice)) - Free AI Text-to-Speech & Real-Time Voice Calls with realistic and emotional voices
 
 ## Onova 🇺🇦
